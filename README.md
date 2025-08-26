@@ -1,0 +1,2 @@
+# Mixture_Uniform_Weibull
+R_scripts/plot_mixture_uniform_weibull.R
